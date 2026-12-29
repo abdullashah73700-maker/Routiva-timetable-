@@ -1,0 +1,6 @@
+name: routiva_timetable_parser
+description: An offline timetable text parser extracted from Routiva.
+version: 0.1.0
+publish_to: none
+environment:
+  sdk: '>=3.0.0 <4.0.0'
